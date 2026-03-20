@@ -1,0 +1,171 @@
+:root{
+    --bg-color: #f4f6f8;
+    --card-color: #ffffff;
+    --text-color: #222;
+    --primary-color: #3b82f6;
+    --danger-color: #ef4444
+    --border-color: #dcdcdc;
+    --shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.dark {
+    --bg-color: #1e1e1e;
+    --card-color: #2b2b2b;
+    --text-color: #f5f5f5;
+    --primary-color: #60a5fa;
+    --danger-color: #f87171;
+    --border-color: #444;
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.topo {
+    background: blue;
+    color: white;
+    display: flex;
+    justify-content: space-betwen;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-colums: 1fr 1fr;
+    gap: 20px;
+    padding: 0 16px;
+}
+
+.painel {
+    background-color: var(--card-color);
+    border: 1px solid black;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.campo label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.campo input,
+.campo textarea,
+.campo select {
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 8px;
+    outiline: none;
+}
+
+.campo textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.task-card {
+    border: 1px solid var(--border-color);
+    border-left: 6px solid var(--primary-color);
+    border-radius: 10px;
+    padding: 16px;
+    background: #fff;
+}
+
+.task-card h3 {
+    margin-top: 0
+}
+
+.task-card .meta {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.task-card .actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.btn-delete,
+.btn-done {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: ponter;
+}
+
+.btn-done {
+    background-color: #22c55e;
+    color: white;
+}
+
+.btn-delete {
+    background-color: red;
+    color: black;
+}
+
+.completed {
+    opacity: 0.6;
+    text-decoration: line-through;
+}
+
+.rodape {
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.theme-Toggle {
+	position: absolute;
+	right: 50px;
+	padding: 10px;
+	border-radius: 10px;
+}
+
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .topo {
+        flex-direction: colum;
+        gap: 12px;
+    }
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header class="topo">
+        <div>
+            <h1>TaskFlow - Gerenciador de Tarefas</h1>
+            <p>Organize suas tarefas do dia a dia</p>
+        </div>
+		<div>
+			<button id="themeToggle" class="theme-Toggle">Alternar Tema</button>
+		</div>
+    </header>
+
+    <main class="container">
+        <section class="painel">
+            <h2>Nova tarefa</h2>
+
+            <form id="taskForm">
+                <div class="campo">
+                    <label for="titulo">Título</label>
+                    <input type="text" id="title" name="titulo" placeholder="Digite o título">
+                </div>
+
+                <div class="campo">
+                    <label for="descricao">Descrição</label>
+                    <textarea id="descricao" name="descricao" placeholder="Detalhes da tarefa"></textarea>
+                </div>
+
+                <div class="campo">
+                    <label for="categoria">Categoria</label>
+                    <select id="categoria" name="categoria">
+                        <option value="">Selecione</option>
+                        <option value="estudo">Estudo</option>
+                        <option value="trabalho">Trabalho</option>
+                        <option value="pessoal">Pessoal</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="prioridade">Prioridade</label>
+                    <select id="prioridade" name="prioridade">
+                        <option value="baixa">Baixa</option>
+                        <option value="media">Média</option>
+                        <option value="alta">Alta</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-primary">Adicionar</button>
+            </form>
+        </section>
+
+        <section class="painel">
+            <h2>Buscar tarefas</h2>
+
+            <div class="campo">
+                <label for="search">Pesquisar</label>
+                <input type="text" id="search" placeholder="Busque por título ou descrição">
+            </div>
+        </section>
+
+        <section class="painel">
+            <h2>Resumo</h2>
+            <p>Total de tarefas: <span id="totalTasks">0</span></p>
+            <p>Tarefas concluídas: <span id="completedTasks">0</span></p>
+        </section>
+
+        <section class="painel">
+            <h2>Lista de tarefas</h2>
+            <div id="taskList" class="task-list">
+                <p>Nenhuma tarefa cadastrada.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>TaskFlow 2026</p>
+    </footer>
+
+    <script type = "module" src="js/main.js" defer></script>
+</body>
+</html>
